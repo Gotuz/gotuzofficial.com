@@ -1,3 +1,5 @@
+ho aggiunto immagini assenti dal codice originale. La correzione strutturale è completa, ma non ho verificato il rendering nel browser con le immagini originali.
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -5,7 +7,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>GOTUZ OFFICIAL</title>
-<meta name="description" content="GOTUZ official website. Discover music, posters and latest releases including The Final Star, Under Water, Lonely Heart and You Could Be.">
 
 <meta name="description" content="Official website of GOTUZ. Listen to new releases, shop official posters, explore music, and stay updated on shows and upcoming releases.">
 <meta name="keywords" content="GOTUZ, Gotuz official, music, artist, posters, shows, The Final Star, Lonely Heart, You Could Be, Under Water, official website">
@@ -13,6 +14,7 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://gotuzofficial.com/">
 
+<!-- Open Graph -->
 <meta property="og:title" content="GOTUZ OFFICIAL">
 <meta property="og:description" content="Official website. Music, art, videos and releases by GOTUZ.">
 <meta property="og:type" content="website">
@@ -21,26 +23,11 @@
 <meta property="og:site_name" content="GOTUZ">
 <meta property="og:locale" content="it_IT">
 
+<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GOTUZ Official – Music, Posters, Shows & New Releases">
 <meta name="twitter:description" content="Official website of GOTUZ. Listen to new releases, shop official posters, explore music, and stay updated on shows and upcoming releases.">
 <meta name="twitter:image" content="https://gotuzofficial.com/lonely-heart_artcover.jpg">
-
-<!-- SOCIAL PREVIEW -->
-<meta property="og:title" content="GOTUZ OFFICIAL">
-<meta property="og:description" content="Official website. Music, art, videos and releases by GOTUZ.">
-<meta property="og:image" content="https://gotuzofficial.com/lonely-heart_artcover.jpg">
-<meta property="og:url" content="https://gotuzofficial.com/">
-<meta property="og:type" content="website">
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NT3W7883Z6"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-NT3W7883Z6');
-</script>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-NT3W7883Z6"></script>
@@ -416,11 +403,11 @@ header a:hover {
 <body>
 
 <header>
-<a href="index.html">HOME</a>
-<a href="shows.html">SHOWS</a>
-<a href="shop.html">SHOP</a>
-<a href="listen.html">LISTEN</a>
-<a href="news.html">NEWS</a>
+    <a href="index.html">HOME</a>
+    <a href="shows.html">SHOWS</a>
+    <a href="shop.html">SHOP</a>
+    <a href="listen.html">LISTEN</a>
+    <a href="news.html">NEWS</a>
 </header>
 
 <div class="hero">
@@ -431,34 +418,38 @@ header a:hover {
     <div class="buttons">
         <a href="shop.html">PRE-ORDER</a>
     </div>
+</div>
 
-        </div>
-    
+<!-- REVOLVER -->
+
+<section class="revolver-section">
+
+    <button class="revolver-btn prev" id="prevBtn" aria-label="Previous">‹</button>
+    <button class="revolver-btn next" id="nextBtn" aria-label="Next">›</button>
+
     <div class="revolver-stage" id="revolverStage">
-        
-  <div class="revolver-item poster" data-type="poster" data-link="shop.html">
+
+        <!-- Stormy Winter -->
+
+        <div class="revolver-item poster" data-type="poster" data-link="shop.html">
             <img src="stormy-winter_poster.jpg" alt="Stormy Winter poster" loading="eager" decoding="async">
             <div class="item-caption">
                 <div class="title">Stormy Winter</div>
                 <div class="meta">single, 2026<br>poster</div>
             </div>
         </div>
-    
-<section class="revolver-section">
-    <button class="revolver-btn prev" id="prevBtn" aria-label="Previous">‹</button>
-    <button class="revolver-btn next" id="nextBtn" aria-label="Next">›</button>
 
-<div class="revolver-item cover" data-type="cover" data-link="listen.html">
+        <!-- Keep Moving -->
+
+        <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="keep-moving_artcover.jpg" alt="Keep Moving cover art" loading="eager" decoding="async">
             <div class="item-caption">
                 <div class="title">Keep Moving</div>
                 <div class="meta">single, 2026<br>single</div>
             </div>
         </div>
-    
-    <div class="revolver-stage" id="revolverStage">
-        
-  <div class="revolver-item poster" data-type="poster" data-link="shop.html">
+
+        <div class="revolver-item poster" data-type="poster" data-link="shop.html">
             <img src="keep-moving_poster.jpg" alt="Keep Moving poster" loading="eager" decoding="async">
             <div class="item-caption">
                 <div class="title">Keep Moving</div>
@@ -466,18 +457,17 @@ header a:hover {
             </div>
         </div>
 
-    
-      <div class="revolver-item cover" data-type="cover" data-link="listen.html">
+        <!-- Evolution -->
+
+        <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="evolution_artcover.jpg" alt="Evolution cover art" loading="eager" decoding="async">
             <div class="item-caption">
                 <div class="title">Evolution</div>
                 <div class="meta">single, 2026<br>single</div>
             </div>
         </div>
-    
-    <div class="revolver-stage" id="revolverStage">
-        
-  <div class="revolver-item poster" data-type="poster" data-link="shop.html">
+
+        <div class="revolver-item poster" data-type="poster" data-link="shop.html">
             <img src="evolution_poster.jpg" alt="Evolution poster" loading="eager" decoding="async">
             <div class="item-caption">
                 <div class="title">Evolution</div>
@@ -485,14 +475,16 @@ header a:hover {
             </div>
         </div>
 
+        <!-- Show Me Tonight -->
+
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="show-me-tonight_artcover.jpg" alt="Show Me Tonight cover art" loading="eager" decoding="async">
             <div class="item-caption">
-               <div class="title">Show Me Tonight</div>
-               <div class="meta">single, 2026</div>
+                <div class="title">Show Me Tonight</div>
+                <div class="meta">single, 2026</div>
             </div>
-      </div>
-        
+        </div>
+
         <div class="revolver-item poster" data-type="poster" data-link="shop.html">
             <img src="show-me-tonight_poster.jpg" alt="Show Me Tonight poster" loading="eager" decoding="async">
             <div class="item-caption">
@@ -501,13 +493,15 @@ header a:hover {
             </div>
         </div>
 
+        <!-- Every Synthesizer Under The Sun -->
+
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="ESUTS_artcover.jpg" alt="Every Synthesizer Under The Sun cover art" loading="eager" decoding="async">
             <div class="item-caption">
-               <div class="title">Every Synthesizer Under The Sun</div>
-               <div class="meta">single, 2026</div>
+                <div class="title">Every Synthesizer Under The Sun</div>
+                <div class="meta">single, 2026</div>
             </div>
-      </div>
+        </div>
 
         <div class="revolver-item poster" data-type="poster" data-link="shop.html">
             <img src="every-synthesizer-under-the-sun_poster.jpg" alt="Every Synthesizer Under The Sun poster" loading="eager" decoding="async">
@@ -516,6 +510,8 @@ header a:hover {
                 <div class="meta">single, 2026<br>poster</div>
             </div>
         </div>
+
+        <!-- The Final Star -->
 
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="the-final-star_artcover.jpg" alt="The Final Star cover art" loading="eager" decoding="async">
@@ -533,6 +529,8 @@ header a:hover {
             </div>
         </div>
 
+        <!-- Under Water -->
+
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="under-water_artcover.jpg" alt="Under Water cover art" loading="eager" decoding="async">
             <div class="item-caption">
@@ -549,6 +547,8 @@ header a:hover {
             </div>
         </div>
 
+        <!-- Lonely Heart -->
+
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="lonely-heart_artcover.jpg" alt="Lonely Heart cover art" loading="eager" decoding="async">
             <div class="item-caption">
@@ -564,6 +564,8 @@ header a:hover {
                 <div class="meta">21 April 2026<br>poster</div>
             </div>
         </div>
+
+        <!-- You Could Be -->
 
         <div class="revolver-item cover" data-type="cover" data-link="listen.html">
             <img src="you-could-be_artcover.jpg" alt="You Could Be cover art" loading="eager" decoding="async">
@@ -582,46 +584,56 @@ header a:hover {
         </div>
 
     </div>
+
 </section>
 
+<!-- SOCIAL FOOTER -->
+
 <footer class="social-footer">
-<a href="https://www.instagram.com/gotuzmusic" target="_blank">
-<img src="icons/instagram-bw.png" alt="Instagram">
-</a>
-<a href="https://www.facebook.com/gotuzmusic" target="_blank">
-<img src="icons/facebook-bw.png" alt="Facebook">
-</a>
-<a href="https://www.tiktok.com/@gotuzmusic" target="_blank">
-<img src="icons/tiktok-bw.png" alt="TikTok">
-</a>
-<a href="https://twitter.com/gotuzmusic" target="_blank">
-<img src="icons/twitter-bw.png" alt="Twitter/X">
-</a>
-<a href="https://www.youtube.com/channel/UCswtYZ0GRAWyxPbmzjvoNiQ" target="_blank">
-<img src="icons/youtube-bw.png" alt="YouTube">
-</a>
+
+    <a href="https://www.instagram.com/gotuzmusic" target="_blank">
+        <img src="icons/instagram-bw.png" alt="Instagram">
+    </a>
+
+    <a href="https://www.facebook.com/gotuzmusic" target="_blank">
+        <img src="icons/facebook-bw.png" alt="Facebook">
+    </a>
+
+    <a href="https://www.tiktok.com/@gotuzmusic" target="_blank">
+        <img src="icons/tiktok-bw.png" alt="TikTok">
+    </a>
+
+    <a href="https://twitter.com/gotuzmusic" target="_blank">
+        <img src="icons/twitter-bw.png" alt="Twitter/X">
+    </a>
+
+    <a href="https://www.youtube.com/channel/UCswtYZ0GRAWyxPbmzjvoNiQ" target="_blank">
+        <img src="icons/youtube-bw.png" alt="YouTube">
+    </a>
+
 </footer>
 
 <footer class="legal-footer">
-© 2026 GOTUZ
-<a href="privacy.html">Privacy Policy</a>
+    © 2026 GOTUZ
+    <a href="privacy.html">Privacy Policy</a>
 </footer>
+
+<!-- REVOLVER SCRIPT -->
 
 <script>
 if ('scrollRestoration' in history) {
     history.scrollRestoration = 'manual';
 }
 
-window.addEventListener('load', () => {
-    window.scrollTo(0, 0);
-    updateRevolver();
-});
+const items = Array.from(
+    document.querySelectorAll('#revolverStage > .revolver-item')
+);
 
-const items = Array.from(document.querySelectorAll('.revolver-item'));
 const prevBtn = document.getElementById('prevBtn');
 const nextBtn = document.getElementById('nextBtn');
 
-/* centro iniziale = ESUTS_artcover.jpg */
+/* Centro iniziale: Stormy Winter */
+
 let activeIndex = 0;
 
 function mod(n, m) {
@@ -635,6 +647,7 @@ function offsetFromActive(index) {
 
     if (index === activeIndex) return 0;
     if (right <= left) return right;
+
     return -left;
 }
 
@@ -685,16 +698,20 @@ function updateRevolver() {
             transform = `translate3d(-50%, -50%, 0) translate3d(0px, ${centerY}px, 0) scale(${scaleCenter}) rotateY(0deg)`;
             opacity = 1;
             zIndex = 12;
+
         } else if (rel === 1) {
             transform = `translate3d(-50%, -50%, 0) translate3d(${pos1}px, ${centerY + 14}px, 0) scale(${scale1}) rotateY(-${rot1}deg)`;
             opacity = op1;
             zIndex = 9;
+
         } else if (rel === -1) {
             transform = `translate3d(-50%, -50%, 0) translate3d(-${pos1}px, ${centerY + 14}px, 0) scale(${scale1}) rotateY(${rot1}deg)`;
             opacity = op1;
             zIndex = 9;
+
         } else if (rel === 2 || rel === -2) {
             const dir = rel > 0 ? 1 : -1;
+
             transform = `translate3d(-50%, -50%, 0) translate3d(${dir * pos2}px, ${centerY + 28}px, 0) scale(${scale2}) rotateY(${dir > 0 ? -rot2 : rot2}deg)`;
             opacity = op2;
             zIndex = 6;
@@ -703,9 +720,9 @@ function updateRevolver() {
         item.style.transform = transform;
         item.style.opacity = opacity;
         item.style.zIndex = zIndex;
+        item.style.pointerEvents = opacity === 0 ? 'none' : 'auto';
 
-        item.classList.remove('center-active');
-        if (rel === 0) item.classList.add('center-active');
+        item.classList.toggle('center-active', rel === 0);
     });
 }
 
@@ -738,7 +755,14 @@ items.forEach((item, i) => {
     });
 });
 
+window.addEventListener('load', () => {
+    window.scrollTo(0, 0);
+    updateRevolver();
+});
+
 window.addEventListener('resize', updateRevolver);
+
+updateRevolver();
 </script>
 
 </body>
